@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicken Kingdom | The Empire</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🍗 <span>Chicken Kingdom</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">Hem</a></li>
+    <li><a href="#menu">Meny</a></li>
+    <li><a href="#contact">Kontakt</a></li>
+    <li><a href="#login">Logga in</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>The King of <br><span class="highlight">Crispy Chicken</span></h1>
+    <p>En smaksensation som regerar över staden. Hemgjorda recept, legendarisk krispighet.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">Se Menyn</a>
+      <a href="#contact" class="btn-secondary">Hitta hit</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <span class="subtitle">Smaka på hovet</span>
+  <h2>Vår Kungliga Meny</h2>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <div class="card-tag">Bestseller</div>
+      <div class="bild-box">
+        <img src="https://fastfoodnutrition.org/item-photos/400x400/162275067751557.png" alt="Emperor Burger">
+      </div>
+      <div class="card-info">
+        <h3>The Emperor</h3>
+        <p>Dubbel krispig kyckling, tryffelmajonnäs och lök.</p>
+        <div class="card-footer">
+          <span class="price">129 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="bild-box">
+        <img src="https://wallpapers.com/images/hd/crispy-chicken-cheeseburger-deluxe-png-xsfn5be68s26rmh9.jpg" alt="Cripsy Deluxe">
+      </div>
+      <div class="card-info">
+        <h3>Crispy Deluxe</h3>
+        <p>Klassisk krispighet med smält cheddarost.</p>
+        <div class="card-footer">
+          <span class="price">99 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">🔥</div>
+      <div class="card-info">
+        <h3>Spicy Kingdom</h3>
+        <p>För de modiga. Dränkt i vår heta chilisås.</p>
+        <div class="card-footer">
+          <span class="price">105 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">🍟</div>
+      <div class="card-info">
+        <h3>Golden Fries</h3>
+        <p>Våra berömda pommes kryddade med havssalt.</p>
+        <div class="card-footer">
+          <span class="price">35 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="bild-box">
+        <img src="https://pngimg.com/d/cocacola_PNG12.png" alt="Icy Cola">
+      </div>
+      <div class="card-info">
+        <h3>Icy Cola</h3>
+        <p>Iskall med citron och is.</p>
+        <div class="card-footer">
+          <span class="price">25 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="card-img">🍓</div>
+      <div class="card-info">
+        <h3>Berry Shake</h3>
+        <p>Krämig milkshake på jordgubbar.</p>
+        <div class="card-footer">
+          <span class="price">49 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="menu-card">
+      <div class="card-img">🍓</div>
+      <div class="card-info">
+        <h3>Berry Shake</h3>
+        <p>Lyxig milkshake med jordgubb.</p>
+        <div class="card-footer">
+          <span class="price">49 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <div class="bild-box">
+        <img src="https://mb.cision.com/Public/19470/4323971/ad2cef6f9c59e3dc_800x800ar.jpg" alt="Limited Edition Shake">
+      </div>
+      <div class="card-info">
+        <h3>Limited Edition Shake</h3>
+        <p>Extremt fylld premiumshake för den kräsne.</p>
+        <div class="card-footer">
+          <span class="price">49 kr</span>
+          <button class="btn-add">+</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-container">
+    <h2>Hitta Hit</h2>
+    <p>📍 Kycklinggränd 1, Matstaden | 📞 08-123 456 00</p>
+    <form class="contact-form" onsubmit="sendForm(event)">
+      <input type="text" placeholder="Namn" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Meddelande..." rows="4"></textarea>
+      <button type="submit" class="btn-primary">Skicka</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Chicken Kingdom. The Crispy Empire.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
